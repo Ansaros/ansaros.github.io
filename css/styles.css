@@ -323,7 +323,7 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  object-position: 50% 80%;
+  object-position: 50% 35%;
 }
 
 .hero-new-overlay {

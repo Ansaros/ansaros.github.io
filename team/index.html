@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="team_page_title">Команда - Nelly dental clinic</title>
+    <link rel="icon" type="image/jpeg" href="../img/logo.jpeg">
+
+    <!-- Шрифты и иконки -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/doctors-styles.css">
+</head>
+<body>
+    <!-- ─────── Top Bar ─────── -->
+    <div class="top-bar">
+        <div class="container top-bar-container">
+            <div class="top-bar-info">
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot icon"></i>
+                    <span class="top" data-translate="address">Улы Дала, 35, Город Астана</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock icon"></i>
+                    <span class="top" data-translate="schedule">Пн-Пт 10:00-19:00  Сб, Вс 10:00-16:00</span>
+                </div>
+                <div class="info-item phone">
+                    <i class="fa-solid fa-phone icon"></i>
+                    <span>+7 705 402 61 81</span>
+                </div>
+            </div>
+
+            <div class="top-bar-right">
+                <!-- Language Switcher -->
+                <div class="language-switcher">
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="kz">KZ</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/nelly_dental/" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/77054026181" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://t.me/nellydentalclinic" class="social-icon"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─────── Header ─────── -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Логотип -->
+            <div class="logo">
+                <a href="/">Nelly<span>dental clinic</span></a>
+            </div>
+
+            <!-- Основная навигация (десктоп) -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="/" data-translate="nav_home">ГЛАВНАЯ</a></li>
+                    <li><a href="/price/" data-translate="nav_prices">ЦЕНЫ</a></li>
+                    <li><a href="/cases/" data-translate="nav_cases">КЕЙСЫ</a></li>
+                    <li><a href="/doctors/" data-translate="nav_doctors">ВРАЧИ</a></li>
+                    <li><a href="/team/" class="active" data-translate="nav_team">КОМАНДА</a></li>
+                    <li><a href="/contacts/" data-translate="nav_contacts">КОНТАКТЫ</a></li>
+                    <li><a href="/reviews/" data-translate="nav_reviews">ОТЗЫВЫ</a></li>
+                    <li><a href="/media/" data-translate="nav_media">МЕДИА</a></li>
+                </ul>
+            </nav>
+
+            <!-- Бургер-меню -->
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Оверлей для мобильного меню -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- Мобильное меню -->
+    <nav class="mobile-nav" id="mobileNav">
+        <button class="close-menu" id="closeMenu">
+            <i class="fa-solid fa-times"></i>
+        </button>
+        <div class="mobile-nav-content">
+            <!-- Mobile Language Switcher -->
+            <div class="mobile-language-switcher">
+                <button class="mobile-lang-btn" data-lang="ru">RU</button>
+                <button class="mobile-lang-btn" data-lang="kz">KZ</button>
+                <button class="mobile-lang-btn" data-lang="en">EN</button>
+            </div>
+
+            <div class="mobile-logo">
+                <span>Nelly</span>
+                <small>dental clinic</small>
+            </div>
+            <ul>
+                <li><a href="/"><i class="fa-solid fa-house"></i><span data-translate="nav_home">Главная</span></a></li>
+                <li><a href="/price/"><i class="fa-solid fa-tenge-sign"></i><span data-translate="nav_prices">Цены</span></a></li>
+                <li><a href="/cases/"><i class="fa-solid fa-images"></i><span data-translate="nav_cases">Кейсы</span></a></li>
+                <li><a href="/doctors/"><i class="fa-solid fa-user-doctor"></i><span data-translate="nav_doctors">Врачи</span></a></li>
+                <li><a href="/team/"><i class="fa-solid fa-users"></i><span data-translate="nav_team">Команда</span></a></li>
+                <li><a href="/contacts/"><i class="fa-solid fa-phone"></i><span data-translate="nav_contacts">Контакты</span></a></li>
+                <li><a href="/reviews/"><i class="fa-solid fa-star"></i><span data-translate="nav_reviews">Отзывы</span></a></li>
+                <li><a href="/media/"><i class="fa-solid fa-play"></i><span data-translate="nav_media">Медиа</span></a></li>
+            </ul>
+            <div class="mobile-contact">
+                <a href="tel:+77054026181" class="mobile-phone">
+                    <i class="fa-solid fa-phone"></i>
+                    +7 705 402 61 81
+                </a>
+                <div class="mobile-social">
+                    <a href="https://www.instagram.com/nelly_dental/" class="mobile-social-link">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/77054026181" class="mobile-social-link">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://t.me/nellydentalclinic" class="mobile-social-link">
+                        <i class="fa-brands fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ─────── Beautiful Hero Section ─────── -->
+    <section class="doctors-hero-beautiful">
+        <div class="hero-background-doctors">
+            <div class="floating-doctors-shapes">
+                <div class="doctors-shape doctors-shape-1">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <div class="doctors-shape doctors-shape-2">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <div class="doctors-shape doctors-shape-3">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </div>
+                <div class="doctors-shape doctors-shape-4">
+                    <i class="fa-solid fa-tooth"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content-doctors">
+                <div class="hero-text-doctors">
+                    <div class="breadcrumb-doctors">
+                        <a href="/" data-translate="nav_home">Главная</a>
+                        <span class="separator">✦</span>
+                        <span data-translate="nav_team">Команда</span>
+                    </div>
+
+                    <h1 class="hero-title-doctors">
+                        <span class="title-word-doctors" data-translate="team_hero_title_part1">НАША</span>
+                        <span class="title-word-doctors" data-translate="team_hero_title_part2">КОМАНДА</span>
+                        <span class="title-accent-doctors" data-translate="team_hero_title_accent">администраторы и ассистенты</span>
+                    </h1>
+
+                    <p class="hero-subtitle-doctors" data-translate="team_hero_subtitle">
+                        Внимательные администраторы и опытные ассистенты стоматологов, которые заботятся о вашем комфорте с первой минуты визита.
+                    </p>
+
+                    <div class="hero-stats-doctors">
+                        <div class="stat-doctors">
+                            <div class="stat-number-doctors" id="teamCount">0</div>
+                            <div class="stat-label-doctors" data-translate="team_stat_members">Сотрудников</div>
+                        </div>
+                        <div class="stat-doctors">
+                            <div class="stat-number-doctors" id="teamRolesCount">0</div>
+                            <div class="stat-label-doctors" data-translate="team_stat_roles">Направлений</div>
+                        </div>
+                        <div class="stat-doctors">
+                            <div class="stat-number-doctors">100%</div>
+                            <div class="stat-label-doctors" data-translate="team_stat_care">Забота о пациентах</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta-doctors">
+                        <button class="scroll-to-doctors-btn" onclick="TeamPageUtils.scrollToTeam()">
+                            <i class="fa-solid fa-users"></i>
+                            <span data-translate="team_scroll_btn">Познакомиться с командой</span>
+                            <div class="btn-ripple-doctors"></div>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-visual-doctors">
+                    <div class="team-showcase">
+                        <div class="team-image-main">
+                            <img src="../img/glav.jpeg" alt="Команда Nelly dental clinic" loading="lazy" style="object-position: 50% 25%;">
+                            <div class="image-overlay-doctors">
+                                <div class="overlay-content">
+                                    <h3 data-translate="team_showcase_title">Наша команда</h3>
+                                    <p data-translate="team_showcase_subtitle">Забота и внимание к каждому пациенту</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="team-features">
+                            <div class="feature-item-doctors">
+                                <div class="feature-icon-doctors">
+                                    <i class="fa-solid fa-headset"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4 data-translate="team_feature_admins_title">Администраторы</h4>
+                                    <p data-translate="team_feature_admins_desc">Удобная запись и сопровождение</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item-doctors">
+                                <div class="feature-icon-doctors">
+                                    <i class="fa-solid fa-user-nurse"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4 data-translate="team_feature_assistants_title">Ассистенты</h4>
+                                    <p data-translate="team_feature_assistants_desc">Слаженная работа в 4 руки</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item-doctors">
+                                <div class="feature-icon-doctors">
+                                    <i class="fa-solid fa-heart"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4 data-translate="team_feature_comfort_title">Комфорт</h4>
+                                    <p data-translate="team_feature_comfort_desc">Дружелюбная атмосфера</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────── Data Status Section ─────── -->
+    <section class="doctors-status-section">
+        <div class="container">
+            <div class="data-status-doctors">
+                <div id="teamDataStatus" class="status-loading">
+                    <i class="fa-solid fa-spinner fa-spin"></i> <span data-translate="team_status_loading">Загрузка информации о команде...</span>
+                </div>
+                <div id="teamLastUpdate" class="last-update"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────── Filter Section ─────── -->
+    <section class="doctors-filter-section">
+        <div class="container">
+            <div class="filter-header-doctors">
+                <h2 data-translate="team_filter_title">Администраторы и ассистенты</h2>
+                <p data-translate="team_filter_subtitle">Выберите категорию, чтобы познакомиться с сотрудниками клиники</p>
+            </div>
+
+            <div class="doctors-filter-buttons" id="teamFilterButtons">
+                <button class="doctors-filter-btn active" data-filter="all">
+                    <i class="fa-solid fa-users"></i>
+                    <span data-translate="team_filter_all">Вся команда</span>
+                    <div class="filter-count" id="allTeamCount">0</div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────── Team Grid ─────── -->
+    <section class="doctors-grid-beautiful">
+        <div class="container">
+            <div class="doctors-list-beautiful" id="teamList">
+                <div class="loading-doctors">
+                    <div class="loading-spinner">
+                        <i class="fa-solid fa-spinner fa-spin"></i>
+                    </div>
+                    <p data-translate="team_loading_text">Загружаем информацию о команде...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────── Member Details Modal ─────── -->
+    <div class="doctor-modal-overlay" id="teamModalOverlay">
+        <div class="doctor-modal" id="teamModal">
+            <button class="modal-close" id="teamModalClose">
+                <i class="fa-solid fa-times"></i>
+            </button>
+
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="doctor-main-info">
+                        <div class="doctor-photo">
+                            <img id="modalMemberPhoto" src="../img/avatar.jpg" alt="">
+                        </div>
+                        <div class="doctor-info">
+                            <h2 id="modalMemberName"></h2>
+                            <p class="doctor-specialization" id="modalMemberRole"></p>
+                            <div class="doctor-experience" id="modalMemberExperience"></div>
+                        </div>
+                    </div>
+                    <button class="book-appointment-btn" id="modalContactBtn">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span data-translate="team_modal_contact_btn">Написать в WhatsApp</span>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="doctor-description-section">
+                        <h3><i class="fa-solid fa-user"></i> <span data-translate="team_modal_about">О сотруднике</span></h3>
+                        <p id="modalMemberDescription"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─────── Footer ─────── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <a href="/">Nelly dental clinic</a>
+                    </div>
+                    <p data-translate="footer_description">Стоматология 5 звезд</p>
+                    <p data-translate="address">Улы Дала, 35, Город Астана</p>
+                    <p data-translate="schedule">Пн-Пт 10:00-19:00  Сб, Вс 10:00-16:00</p>
+                    <p>+7 705 402 61 81</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h3 data-translate="footer_navigation">Навигация</h3>
+                    <ul>
+                        <li><a href="/" data-translate="nav_home">Главная</a></li>
+                        <li><a href="/price/" data-translate="nav_prices">Цены</a></li>
+                        <li><a href="/cases/" data-translate="nav_cases">Кейсы</a></li>
+                        <li><a href="/doctors/" data-translate="nav_doctors">Врачи</a></li>
+                        <li><a href="/team/" data-translate="nav_team">Команда</a></li>
+                        <li><a href="/contacts/" data-translate="nav_contacts">Контакты</a></li>
+                        <li><a href="/reviews/" data-translate="nav_reviews">Отзывы</a></li>
+                        <li><a href="/media/" data-translate="nav_media">Медиа</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h3 data-translate="footer_social">Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="https://wa.me/77054026181" class="social-link">WhatsApp</a>
+                        <a href="https://www.instagram.com/nelly_dental/" class="social-link">Instagram</a>
+                        <a href="https://t.me/nellydentalclinic" class="social-link">Telegram</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p data-translate="copyright">© 2025 Nelly dental clinic. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ─────── JS ─────── -->
+    <script src="../js/team-script.js"></script>
+</body>
+</html>
