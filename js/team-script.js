@@ -2,7 +2,7 @@
 const TEAM_GOOGLE_SHEETS_CONFIG = {
   API_KEY: "AIzaSyAPNoe4hXwejLxnUr04bqEeWZRE7VqJYP4",
   // Вставьте ID вашей новой Google Таблицы (часть ссылки между /d/ и /edit)
-  SPREADSHEET_ID: "YOUR_TEAM_SPREADSHEET_ID",
+  SPREADSHEET_ID: "1dO81rol3tt8HcxbiWRqHPNJGk3N5RjnAA_Zr1OHtHlU",
   CACHE_DURATION: 5 * 60 * 1000, // 5 минут кеширования
 }
 
@@ -31,6 +31,12 @@ class TeamGoogleDriveConverter {
     const fileId = this.extractFileId(url)
     if (!fileId) return url
     return `https://drive.google.com/thumbnail?id=${fileId}&sz=${size}`
+  }
+
+  static convertToLh3Url(url, size = "w800") {
+    const fileId = this.extractFileId(url)
+    if (!fileId) return url
+    return `https://lh3.googleusercontent.com/d/${fileId}=${size}`
   }
 
   static convertToDirectUrl(url) {
@@ -311,11 +317,16 @@ class TeamPageManager {
 
     try {
       const sheetName = this.getSheetName(this.currentLanguage)
-      let values = await this.fetchSheetValues(sheetName)
+      let values = await this.fetchSheetValues(sheetName, true)
 
       // Если листа для KZ/EN пока нет — пробуем основной лист «Команда»
       if (!values && sheetName !== "Команда") {
-        values = await this.fetchSheetValues("Команда")
+        values = await this.fetchSheetValues("Команда", true)
+      }
+
+      // Если лист называется иначе (например «Лист1» или «Sheet1») — читаем первый лист таблицы
+      if (!values) {
+        values = await this.fetchSheetValues("", false)
       }
 
       if (values && values.length > 0) {
@@ -342,13 +353,14 @@ class TeamPageManager {
     }
   }
 
-  async fetchSheetValues(sheetName) {
-    const range = encodeURIComponent(`${sheetName}!A:E`)
+  async fetchSheetValues(sheetName, allowNotFound = false) {
+    const rawRange = sheetName ? `${sheetName}!A:E` : "A:E"
+    const range = encodeURIComponent(rawRange)
     const url = `https://sheets.googleapis.com/v4/spreadsheets/${TEAM_GOOGLE_SHEETS_CONFIG.SPREADSHEET_ID}/values/${range}?key=${TEAM_GOOGLE_SHEETS_CONFIG.API_KEY}`
     const response = await fetch(url)
 
     if (!response.ok) {
-      if (sheetName !== "Команда" && response.status === 400) {
+      if (allowNotFound && response.status === 400) {
         return null
       }
       const errorText = await response.text()
@@ -360,7 +372,7 @@ class TeamPageManager {
   }
 
   // ===== ОБРАБОТКА ДАННЫХ =====
-  // A: ФИО, B: Стаж (необяз.), C: Должность (Администратор / Ассистент), D: Фото (URL / Google Drive), E: Описание (необяз.)
+  // A: ФИО, B: Специализация (Должность), C: Ссылка на фото (Google Drive / URL), D: Описание
   processTeamData(values) {
     this.teamData = []
     this.roles.clear()
@@ -372,18 +384,19 @@ class TeamPageManager {
       const name = this.cleanText(row[0])
       if (!name) continue
 
-      const experience = this.cleanText(row[1])
-      const role = this.cleanText(row[2]) || this.translations[this.currentLanguage].role_default
-      const originalPhotoUrl = this.cleanText(row[3]) || "../img/avatar.jpg"
+      const role = this.cleanText(row[1]) || this.translations[this.currentLanguage].role_default
+      const originalPhotoUrl = this.cleanText(row[2]) || "../img/avatar.jpg"
       const photoUrl = TeamGoogleDriveConverter.convertToThumbnail(originalPhotoUrl, this.imageSize)
-      const description = this.cleanText(row[4])
+      const fallbackPhotoUrl = TeamGoogleDriveConverter.convertToLh3Url(originalPhotoUrl, this.imageSize)
+      const description = this.cleanText(row[3])
 
       this.teamData.push({
         id: `team_${i + 1}`,
         name,
-        experience,
+        experience: "",
         role,
         photoUrl,
+        fallbackPhotoUrl,
         originalPhotoUrl,
         description,
       })
@@ -423,19 +436,7 @@ class TeamPageManager {
         (member) => `
       <div class="doctor-card-beautiful" data-role="${member.role.toLowerCase()}" data-member-id="${member.id}">
         <div class="doctor-image-beautiful">
-          <img src="${member.photoUrl}" alt="${member.name}" loading="lazy" onerror="this.src='../img/avatar.jpg'">
-          <div class="doctor-overlay-beautiful">
-            <div class="overlay-content-doctors">
-              <button class="view-doctor-btn" data-member-id="${member.id}">
-                <i class="fa-solid fa-info-circle"></i>
-                <span>${dict.card_view_details}</span>
-              </button>
-              <button class="book-doctor-btn" data-member-name="${member.name}">
-                <i class="fa-brands fa-whatsapp"></i>
-                <span>${dict.card_contact_btn}</span>
-              </button>
-            </div>
-          </div>
+          <img src="${member.photoUrl}" alt="${member.name}" loading="lazy" referrerpolicy="no-referrer" data-fallback="${member.fallbackPhotoUrl}" onerror="if(this.dataset.fallback && this.src !== this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback='';}else{this.onerror=null;this.src='../img/avatar.jpg';}">
         </div>
 
         <div class="doctor-content-beautiful">
@@ -448,34 +449,6 @@ class TeamPageManager {
           <p class="doctor-description-beautiful">
             ${member.description || dict.card_default_description}
           </p>
-
-          <div class="doctor-stats-beautiful">
-            ${
-              member.experience
-                ? `
-              <div class="stat-item">
-                <i class="fa-solid fa-calendar-check"></i>
-                <span>${member.experience} ${dict.card_stat_experience}</span>
-              </div>
-            `
-                : ""
-            }
-            <div class="stat-item">
-              <i class="fa-solid fa-heart"></i>
-              <span>${dict.card_stat_care}</span>
-            </div>
-          </div>
-
-          <div class="doctor-actions-beautiful">
-            <button class="secondary-btn-doctors view-details-btn" data-member-id="${member.id}">
-              <i class="fa-solid fa-info-circle"></i>
-              <span>${dict.card_view_details}</span>
-            </button>
-            <button class="primary-btn-doctors" data-member-name="${member.name}">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span>${dict.card_contact_btn}</span>
-            </button>
-          </div>
         </div>
       </div>
     `
