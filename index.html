@@ -134,16 +134,34 @@
   </nav>
 
   <!-- ─────── Hero ─────── -->
-  <section class="hero-new">
-    <div class="hero-new-background">
-      <img src="img/glav.jpeg" alt="Команда Nelly dental clinic" class="hero-new-image" />
-      <div class="hero-new-overlay"></div>
+  <section class="hero">
+    <div class="hero__decor" aria-hidden="true">
+      <span class="hero__curve-blush"></span>
+      <span class="hero__curve-mauve"></span>
+      <span class="hero__orb-soft"></span>
     </div>
 
-    <div class="hero-new-content">
-      <div class="hero-new-actions">
-        <a href="https://wa.me/77054026181" class="hero-new-btn primary" data-translate="hero_appointment">ЗАПИСАТЬСЯ НА ПРИЕМ</a>
-        <a href="#about" class="hero-new-btn secondary" data-translate="hero_about">О КЛИНИКЕ</a>
+    <div class="hero__media">
+      <img src="img/glav.jpeg" alt="Команда Nelly Dental Clinic" class="hero__image" />
+    </div>
+
+    <div class="container hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span data-translate="hero_title_start">Здоровая улыбка начинается</span>
+          <span class="hero__title-accent" data-translate="hero_title_accent">с заботы</span>
+        </h1>
+
+        <p class="hero__subtitle" data-translate="hero_subtitle">
+          Современная стоматология с индивидуальным подходом
+        </p>
+
+        <div class="hero__actions">
+          <a href="https://wa.me/77054026181" class="hero__btn" target="_blank" rel="noopener noreferrer">
+            <span data-translate="hero_appointment">Записаться на приём</span>
+            <i class="fa-solid fa-arrow-right hero__btn-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
     </div>
   </section>

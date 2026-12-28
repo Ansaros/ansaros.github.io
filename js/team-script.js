@@ -236,7 +236,7 @@ class TeamPageManager {
     this.lastUpdateTime = null
     this.isLoading = false
     this.imageSize = "w800"
-    this.currentLanguage = localStorage.getItem("selectedLanguage") || "ru"
+    this.currentLanguage = localStorage.getItem("language") || "ru"
     this.translations = window.translations_team
 
     this.init()
@@ -267,7 +267,7 @@ class TeamPageManager {
         const newLang = btn.getAttribute("data-lang")
         if (newLang && newLang !== this.currentLanguage) {
           this.currentLanguage = newLang
-          localStorage.setItem("selectedLanguage", newLang)
+          localStorage.setItem("language", newLang)
           updateActiveBtns(newLang)
           this.applyTranslations(newLang)
           await this.loadTeamData()

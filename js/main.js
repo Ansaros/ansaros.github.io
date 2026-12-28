@@ -19,7 +19,10 @@ const translations_main = {
     nav_media: "МЕДИА",
 
     // Hero section
-    hero_appointment: "ЗАПИСАТЬСЯ НА ПРИЕМ",
+    hero_title_start: "Здоровая улыбка начинается",
+    hero_title_accent: "с заботы",
+    hero_subtitle: "Современная стоматология с индивидуальным подходом",
+    hero_appointment: "Записаться на приём",
     hero_about: "О КЛИНИКЕ",
 
     // Tagline
@@ -93,7 +96,10 @@ const translations_main = {
     nav_media: "МЕДИА",
 
     // Hero section
-    hero_appointment: "ҚАБЫЛДАУҒА ЖАЗЫЛУ",
+    hero_title_start: "Сау күлімсіреу басталады",
+    hero_title_accent: "қамқорлықтан",
+    hero_subtitle: "Жеке көзқараспен заманауи стоматология",
+    hero_appointment: "Қабылдауға жазылу",
     hero_about: "КЛИНИКА ТУРАЛЫ",
 
     // Tagline
@@ -166,7 +172,10 @@ const translations_main = {
     nav_media: "MEDIA",
 
     // Hero section
-    hero_appointment: "BOOK APPOINTMENT",
+    hero_title_start: "A healthy smile begins",
+    hero_title_accent: "with care",
+    hero_subtitle: "Modern dentistry with an individual approach",
+    hero_appointment: "Book an appointment",
     hero_about: "ABOUT CLINIC",
 
     // Tagline

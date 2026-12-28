@@ -1256,7 +1256,7 @@ const translations_doctors = {
 }
 
 // ===== ТЕКУЩИЙ ЯЗЫК =====
-let currentLanguage_doctors = localStorage.getItem("language_doctors") || "ru"
+let currentLanguage_doctors = localStorage.getItem("language") || "ru"
 
 // ===== СИСТЕМА ПЕРЕВОДОВ =====
 function translateDoctorsPage() {
@@ -1288,7 +1288,7 @@ function translateDoctorsPage() {
 
 function switchLanguage_doctors(lang) {
   currentLanguage_doctors = lang
-  localStorage.setItem("language_doctors", lang)
+  localStorage.setItem("language", lang)
 
   // Update active language buttons
   document.querySelectorAll(".lang-btn, .mobile-lang-btn").forEach((btn) => {
