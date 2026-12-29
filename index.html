@@ -13,8 +13,7 @@
   <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
 
   <!-- Основные стили проекта -->
-  <link rel="stylesheet" href="css/styles.css" />
-  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
 </head>
 <body>
   <!-- ─────── Top Bar ─────── -->
@@ -57,7 +56,7 @@
     <div class="container header-container">
       <!-- Логотип -->
       <div class="logo">
-        <a href="/">Nelly<span>dental clinic</span></a>
+        <a href="/"><img src="img/logo-mark.png" alt="Nelly dental clinic" class="brand-logo-img" /><span class="logo-wordmark"><strong>Nelly</strong><small>dental clinic</small></span></a>
       </div>
 
       <!-- Основная навигация (десктоп) -->
@@ -100,6 +99,7 @@
       </div>
 
       <div class="mobile-logo">
+        <img src="img/logo.jpeg" alt="Nelly dental clinic" class="brand-logo-img brand-logo-img--mobile" />
         <span>Nelly</span>
         <small>dental clinic</small>
       </div>
@@ -169,43 +169,108 @@
   <!-- ─────── Tagline ─────── -->
   <section class="tagline-section">
     <div class="container">
-      <img src="img/logo.jpeg" class="logo-img">
-      <h2 class="tagline-text" data-translate="tagline">
-        МЫ РАБОТАЕМ НЕ НА ПОТОК, А НА РЕЗУЛЬТАТ!
-      </h2>
+      <p class="tagline-text" data-translate="tagline">
+        Мы работаем не на поток, а на результат!
+      </p>
+    </div>
+  </section>
+
+  <!-- ─────── Services ─────── -->
+  <section class="home-services">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-translate="home_services_title">Основные услуги</h2>
+        <p data-translate="home_services_subtitle">Полный спектр современной стоматологии для всей семьи</p>
+      </div>
+
+      <div class="home-services-grid">
+        <a href="/price/" class="home-service-card">
+          <div class="home-service-icon"><i class="fa-solid fa-tooth"></i></div>
+          <h3 data-translate="hs_therapy_title">Терапия и гигиена</h3>
+          <p data-translate="hs_therapy_desc">Лечение кариеса, профессиональная чистка и профилактика</p>
+          <span class="home-service-link"><span data-translate="hs_more">Подробнее</span> <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/price/" class="home-service-card">
+          <div class="home-service-icon"><i class="fa-solid fa-teeth"></i></div>
+          <h3 data-translate="hs_ortho_title">Ортодонтия</h3>
+          <p data-translate="hs_ortho_desc">Брекеты и элайнеры для ровной и гармоничной улыбки</p>
+          <span class="home-service-link"><span data-translate="hs_more">Подробнее</span> <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/price/" class="home-service-card">
+          <div class="home-service-icon"><i class="fa-solid fa-screwdriver"></i></div>
+          <h3 data-translate="hs_implant_title">Имплантация</h3>
+          <p data-translate="hs_implant_desc">Надёжное восстановление зубов современными системами</p>
+          <span class="home-service-link"><span data-translate="hs_more">Подробнее</span> <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/price/" class="home-service-card">
+          <div class="home-service-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3 data-translate="hs_prostho_title">Протезирование</h3>
+          <p data-translate="hs_prostho_desc">Эстетичные коронки и виниры с естественным видом</p>
+          <span class="home-service-link"><span data-translate="hs_more">Подробнее</span> <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/price/" class="home-service-card">
+          <div class="home-service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 data-translate="hs_whiten_title">Отбеливание</h3>
+          <p data-translate="hs_whiten_desc">Бережное и безопасное осветление эмали</p>
+          <span class="home-service-link"><span data-translate="hs_more">Подробнее</span> <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/price/" class="home-service-card">
+          <div class="home-service-icon"><i class="fa-solid fa-child-reaching"></i></div>
+          <h3 data-translate="hs_kids_title">Детский приём</h3>
+          <p data-translate="hs_kids_desc">Мягкий подход и забота о зубах с раннего возраста</p>
+          <span class="home-service-link"><span data-translate="hs_more">Подробнее</span> <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>
+
+      <div class="home-services-cta">
+        <a href="/price/" class="home-outline-btn">
+          <span data-translate="hs_all_prices">Посмотреть все цены</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- ─────── About ─────── -->
   <section class="about-main" id="about">
     <div class="container">
-      <div class="about-content">
-        <div class="about-text">
-          <h2 data-translate="mission_title">НАША МИССИЯ</h2>
-          <p class="about-lead" data-translate="mission_text">
-            Мы верим в то, что прививая навыки своевременного обращения к
-            стоматологу, правильной гигиене полости рта, использование
-            качественных средств гигиены — это всё приводит к осознанной заботе
-            пациента о своём здоровье. Используя высококачественные современные
-            методы лечения, новейшее оборудование, проверенные временем
-            материалы мы добиваемся отличных долгосрочных результатов максимально
-            быстро, комфортно и безболезненно. <br /><br />
-            Наша миссия — донесение до населения нашей прекрасной страны
-            важности профилактики и сохранности своих зубов с рождения и на всю
-            жизнь! Для достижения нашей миссии мы используем понятные и простые
-            методы. <br /><br />
-            Наш девиз — ничего нет лучше своих зубов, данных природой.
-            Отношения с пациентами построены на доверии и честности, что
-            приводит к тому, что нас рекомендуют и лечатся у нас семьями,
-            позволяя нашей команде вдохновляться и развиваться изо дня в день.
-            Профилактика стоматологических заболеваний — это основа здоровья и
-            долгосрочных улыбок.
-          </p>
-          <a href="/cases/" class="about-cta" data-translate="view_works">ПОСМОТРЕТЬ НАШИ РАБОТЫ</a>
-        </div>
+      <div class="about-card">
+        <div class="about-content">
+          <div class="about-text">
+            <h2 data-translate="mission_title">Наша миссия</h2>
+            <p class="about-lead" data-translate="mission_text">
+              Мы верим в то, что прививая навыки своевременного обращения к
+              стоматологу, правильной гигиене полости рта, использование
+              качественных средств гигиены — это всё приводит к осознанной заботе
+              пациента о своём здоровье. Используя высококачественные современные
+              методы лечения, новейшее оборудование, проверенные временем
+              материалы мы добиваемся отличных долгосрочных результатов максимально
+              быстро, комфортно и безболезненно. <br /><br />
+              Наша миссия — донесение до населения нашей прекрасной страны
+              важности профилактики и сохранности своих зубов с рождения и на всю
+              жизнь! Для достижения нашей миссии мы используем понятные и простые
+              методы. <br /><br />
+              Наш девиз — ничего нет лучше своих зубов, данных природой.
+              Отношения с пациентами построены на доверии и честности, что
+              приводит к тому, что нас рекомендуют и лечатся у нас семьями,
+              позволяя нашей команде вдохновляться и развиваться изо дня в день.
+              Профилактика стоматологических заболеваний — это основа здоровья и
+              долгосрочных улыбок.
+            </p>
+            <a href="/cases/" class="about-cta">
+              <span data-translate="view_works">Посмотреть наши работы</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
 
-        <div class="about-image">
-          <img src="img/mission.jfif" alt="Клиника Nelly dental" />
+          <div class="about-image">
+            <img src="img/mission.jfif" alt="Клиника Nelly dental" />
+          </div>
         </div>
       </div>
     </div>
@@ -215,36 +280,38 @@
   <section class="ratings-section">
     <div class="container">
       <div class="section-header">
-        <h2 data-translate="ratings_title">НАШИ РЕЙТИНГИ</h2>
+        <h2 data-translate="ratings_title">Наши рейтинги</h2>
         <p data-translate="ratings_subtitle">Высокие оценки пациентов на ведущих платформах</p>
       </div>
 
       <div class="ratings-grid">
-        <div class="rating-card">
+        <a href="https://go.2gis.com/WTtLh" target="_blank" rel="noopener noreferrer" class="rating-card">
           <div class="rating-icon">
-            <img src="img/2gis.png" alt="2GIS" width="100" height="100" />
+            <img src="img/2gis.png" alt="2GIS" width="64" height="64" />
           </div>
-          <div class="rating-title">2GIS</div>
-          <div class="rating-link">
-            <a href="https://go.2gis.com/WTtLh" target="_blank">2gis.kz</a>
+          <div class="rating-meta">
+            <div class="rating-title">2GIS</div>
+            <div class="rating-stars" aria-hidden="true">★★★★★</div>
+            <span class="rating-platform-link">2gis.kz</span>
           </div>
           <div class="rating-score">
-            <span data-translate="rating_label">Рейтинг</span><br /><strong>5.0</strong>/5.0
+            <strong>4.9</strong><span>/ 5.0</span>
           </div>
-        </div>
+        </a>
 
-        <div class="rating-card">
+        <a href="https://yandex.kz/maps/ru/org/nelly_dental_clinic/214837169477/?ll=71.402913%2C51.099545&z=16" target="_blank" rel="noopener noreferrer" class="rating-card">
           <div class="rating-icon">
-            <img src="img/yandex.png" alt="Yandex" width="100" height="100" />
+            <img src="img/yandex.png" alt="Yandex" width="64" height="64" />
           </div>
-          <div class="rating-title">Yandex</div>
-          <div class="rating-link">
-            <a href="https://yandex.kz/maps/ru/org/nelly_dental_clinic/214837169477/?ll=71.402913%2C51.099545&z=16" target="_blank">Yandex</a>
+          <div class="rating-meta">
+            <div class="rating-title">Yandex</div>
+            <div class="rating-stars" aria-hidden="true">★★★★★</div>
+            <span class="rating-platform-link">yandex.kz</span>
           </div>
           <div class="rating-score">
-            <span data-translate="rating_label">Рейтинг</span><br /><strong>4.6</strong>/5.0
+            <strong>4.7</strong><span>/ 5.0</span>
           </div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -253,7 +320,7 @@
   <section class="testimonials-main">
     <div class="container">
       <div class="section-header">
-        <h2 data-translate="testimonials_title">ОТЗЫВЫ ПАЦИЕНТОВ</h2>
+        <h2 data-translate="testimonials_title">Отзывы пациентов</h2>
         <p data-translate="testimonials_subtitle">
           Реальные истории людей, которые изменили свою жизнь благодаря красивой
           улыбке
@@ -264,9 +331,7 @@
         <!-- Отзыв 1 -->
         <div class="testimonial-card">
           <div class="testimonial-rating">
-            <span class="star">★</span><span class="star">★</span
-            ><span class="star">★</span><span class="star">★</span
-            ><span class="star">★</span>
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
           </div>
           <blockquote data-translate="testimonial_1">
             «Я хочу поделиться своим положительным опытом в стоматологии! Этот
@@ -277,11 +342,9 @@
             заботу и навыки!»
           </blockquote>
           <div class="testimonial-author">
-            <div class="author-avatar">
-              <img src="img/avatar.jpg" alt="Перизат" />
-            </div>
+            <div class="author-initials" aria-hidden="true" data-translate="testimonial_initials_1">ПТ</div>
             <div class="author-info">
-              <h4>Перизат Тазжибаева</h4>
+              <h4 data-translate="testimonial_author_1">Перизат Тазжибаева</h4>
             </div>
           </div>
         </div>
@@ -289,9 +352,7 @@
         <!-- Отзыв 2 -->
         <div class="testimonial-card">
           <div class="testimonial-rating">
-            <span class="star">★</span><span class="star">★</span
-            ><span class="star">★</span><span class="star">★</span
-            ><span class="star">★</span>
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
           </div>
           <blockquote data-translate="testimonial_2">
             «Хочу выразить огромную благодарность всей команде клиники и лично
@@ -299,11 +360,9 @@
             работу! Рекомендую клинику всем, кто ценит качество и заботу».
           </blockquote>
           <div class="testimonial-author">
-            <div class="author-avatar">
-              <img src="img/avatar.jpg" alt="Оксана" />
-            </div>
+            <div class="author-initials author-initials--alt" aria-hidden="true" data-translate="testimonial_initials_2">ОС</div>
             <div class="author-info">
-              <h4>Оксана Савельева</h4>
+              <h4 data-translate="testimonial_author_2">Оксана Савельева</h4>
             </div>
           </div>
         </div>
@@ -311,9 +370,7 @@
         <!-- Отзыв 3 -->
         <div class="testimonial-card">
           <div class="testimonial-rating">
-            <span class="star">★</span><span class="star">★</span
-            ><span class="star">★</span><span class="star">★</span
-            ><span class="star">★</span>
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
           </div>
           <blockquote data-translate="testimonial_3">
             «Замечательная клиника с профессиональным и заботливым персоналом!
@@ -321,13 +378,53 @@
             но и доброжелательная атмосфера.»
           </blockquote>
           <div class="testimonial-author">
-            <div class="author-avatar">
-              <img src="img/avatar.jpg" alt="Сара" />
-            </div>
+            <div class="author-initials author-initials--soft" aria-hidden="true" data-translate="testimonial_initials_3">СА</div>
             <div class="author-info">
-              <h4>Сара Амангелди</h4>
+              <h4 data-translate="testimonial_author_3">Сара Амангелди</h4>
             </div>
           </div>
+        </div>
+      </div>
+
+      <div class="home-reviews-more">
+        <a href="/reviews/" class="home-outline-btn">
+          <span data-translate="all_reviews_btn">Смотреть все отзывы</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────── Final CTA ─────── -->
+  <section class="home-cta">
+    <div class="container">
+      <div class="home-cta-inner">
+        <div class="home-cta-text">
+          <h2 data-translate="home_cta_title">Готовы к здоровой улыбке?</h2>
+          <p data-translate="home_cta_subtitle">
+            Запишитесь на консультацию — подберём удобное время и ответим на все вопросы.
+          </p>
+          <a href="https://wa.me/77054026181" class="hero__btn" target="_blank" rel="noopener noreferrer">
+            <span data-translate="hero_appointment">Записаться на приём</span>
+            <i class="fa-solid fa-arrow-right hero__btn-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="home-cta-contacts">
+          <a href="tel:+77054026181" class="home-cta-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span data-translate="home_cta_phone_label">Телефон</span>
+              <strong>+7 705 402 61 81</strong>
+            </div>
+          </a>
+          <a href="/contacts/" class="home-cta-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span data-translate="home_cta_address_label">Адрес</span>
+              <strong data-translate="address">Улы Дала, 35, Город Астана</strong>
+            </div>
+          </a>
         </div>
       </div>
     </div>
@@ -339,7 +436,7 @@
       <div class="footer-content">
         <div class="footer-info">
           <div class="footer-logo">
-            <a href="/">Nelly dental clinic</a>
+            <a href="/"><img src="img/logo.jpeg" alt="Nelly dental clinic" class="brand-logo-img brand-logo-img--footer" />Nelly dental clinic</a>
           </div>
           <p data-translate="footer_description">Стоматология 5 звезд</p>
           <p data-translate="address">Улы Дала, 35, Город Астана</p>
@@ -379,6 +476,6 @@
 
   <!-- ─────── JS ─────── -->
   <script src="js/script.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>

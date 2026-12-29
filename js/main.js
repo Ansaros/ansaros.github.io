@@ -26,10 +26,28 @@ const translations_main = {
     hero_about: "О КЛИНИКЕ",
 
     // Tagline
-    tagline: "МЫ РАБОТАЕМ НЕ НА ПОТОК, А НА РЕЗУЛЬТАТ!",
+    tagline: "Мы работаем не на поток, а на результат!",
+
+    // Homepage Services
+    home_services_title: "Основные услуги",
+    home_services_subtitle: "Полный спектр современной стоматологии для всей семьи",
+    hs_therapy_title: "Терапия и гигиена",
+    hs_therapy_desc: "Лечение кариеса, профессиональная чистка и профилактика",
+    hs_ortho_title: "Ортодонтия",
+    hs_ortho_desc: "Брекеты и элайнеры для ровной и гармоничной улыбки",
+    hs_implant_title: "Имплантация",
+    hs_implant_desc: "Надёжное восстановление зубов современными системами",
+    hs_prostho_title: "Протезирование",
+    hs_prostho_desc: "Эстетичные коронки и виниры с естественным видом",
+    hs_whiten_title: "Отбеливание",
+    hs_whiten_desc: "Бережное и безопасное осветление эмали",
+    hs_kids_title: "Детский приём",
+    hs_kids_desc: "Мягкий подход и забота о зубах с раннего возраста",
+    hs_more: "Подробнее",
+    hs_all_prices: "Посмотреть все цены",
 
     // About section
-    mission_title: "НАША МИССИЯ",
+    mission_title: "Наша миссия",
     mission_text: `Мы верим в то, что прививая навыки своевременного обращения к
       стоматологу, правильной гигиене полости рта, использование
       качественных средств гигиены — это всё приводит к осознанной заботе
@@ -47,15 +65,22 @@ const translations_main = {
       позволяя нашей команде вдохновляться и развиваться изо дня в день.
       Профилактика стоматологических заболеваний — это основа здоровья и
       долгосрочных улыбок.`,
-    view_works: "ПОСМОТРЕТЬ НАШИ РАБОТЫ",
+    view_works: "Посмотреть наши работы",
 
     // Ratings
-    ratings_title: "НАШИ РЕЙТИНГИ",
+    ratings_title: "Наши рейтинги",
     ratings_subtitle: "Высокие оценки пациентов на ведущих платформах",
     rating_label: "Рейтинг",
 
     // Testimonials
-    testimonials_title: "ОТЗЫВЫ ПАЦИЕНТОВ",
+    testimonials_title: "Отзывы пациентов",
+    all_reviews_btn: "Смотреть все отзывы",
+
+    // Final CTA
+    home_cta_title: "Готовы к здоровой улыбке?",
+    home_cta_subtitle: "Запишитесь на консультацию — подберём удобное время и ответим на все вопросы.",
+    home_cta_phone_label: "Телефон",
+    home_cta_address_label: "Адрес",
     testimonials_subtitle: "Реальные истории людей, которые изменили свою жизнь благодаря красивой улыбке",
     testimonial_1: `«Я хочу поделиться своим положительным опытом в стоматологии! Этот
       медицинский центр проявил высокую клиентоориентированность,
@@ -69,6 +94,12 @@ const translations_main = {
     testimonial_3: `«Замечательная клиника с профессиональным и заботливым персоналом!
       Очень приятно, когда в клинике не только качественное обслуживание,
       но и доброжелательная атмосфера.»`,
+    testimonial_author_1: "Перизат Тазжибаева",
+    testimonial_initials_1: "ПТ",
+    testimonial_author_2: "Оксана Савельева",
+    testimonial_initials_2: "ОС",
+    testimonial_author_3: "Сара Амангелди",
+    testimonial_initials_3: "СА",
 
     // Footer
     footer_description: "Стоматология 5 звезд",
@@ -103,10 +134,28 @@ const translations_main = {
     hero_about: "КЛИНИКА ТУРАЛЫ",
 
     // Tagline
-    tagline: "БІЗ АҒЫНҒА ЕМЕС, НӘТИЖЕГЕ ЖҰМЫС ІСТЕЙМІЗ!",
+    tagline: "Біз ағынға емес, нәтижеге жұмыс істейміз!",
+
+    // Homepage Services
+    home_services_title: "Негізгі қызметтер",
+    home_services_subtitle: "Бүкіл отбасыға арналған заманауи стоматологияның толық спектрі",
+    hs_therapy_title: "Терапия және гигиена",
+    hs_therapy_desc: "Тісжегіні емдеу, кәсіби тазалау және профилактика",
+    hs_ortho_title: "Ортодонтия",
+    hs_ortho_desc: "Тегіс және үйлесімді күлкіге арналған брекеттер мен элайнерлер",
+    hs_implant_title: "Имплантация",
+    hs_implant_desc: "Заманауи жүйелермен тістерді сенімді қалпына келтіру",
+    hs_prostho_title: "Протездеу",
+    hs_prostho_desc: "Табиғи көріністі эстетикалық коронкалар мен винирлер",
+    hs_whiten_title: "Ағарту",
+    hs_whiten_desc: "Эмальді ұқыпты және қауіпсіз ағарту",
+    hs_kids_title: "Балалар қабылдауы",
+    hs_kids_desc: "Ерте жастан бастап тістерге жұмсақ қамқорлық",
+    hs_more: "Толығырақ",
+    hs_all_prices: "Барлық бағаларды көру",
 
     // About section
-    mission_title: "БІЗДІҢ МИССИЯ",
+    mission_title: "Біздің миссия",
     mission_text: `Біз стоматологқа уақтылы жүгіну, ауыз қуысының дұрыс гигиенасы,
       сапалы гигиена құралдарын пайдалану дағдыларын дарыту науқастың өз
       денсаулығына саналы қамқорлық жасауына әкелетініне сенеміз. Жоғары сапалы
@@ -122,15 +171,22 @@ const translations_main = {
       күн сайын шабыттануға және дамуға мүмкіндік береді.
       Стоматологиялық аурулардың профилактикасы — денсаулық пен ұзақ мерзімді
       күлкінің негізі.`,
-    view_works: "БІЗДІҢ ЖҰМЫСТАРДЫ КӨРУ",
+    view_works: "Біздің жұмыстарды көру",
 
     // Ratings
-    ratings_title: "БІЗДІҢ РЕЙТИНГТЕР",
+    ratings_title: "Біздің рейтингтер",
     ratings_subtitle: "Жетекші платформалардағы науқастардың жоғары бағалары",
     rating_label: "Рейтинг",
 
     // Testimonials
-    testimonials_title: "НАУҚАСТАРДЫҢ ПІКІРЛЕРІ",
+    testimonials_title: "Науқастардың пікірлері",
+    all_reviews_btn: "Барлық пікірлерді көру",
+
+    // Final CTA
+    home_cta_title: "Сау күлімсіреуге дайынсыз ба?",
+    home_cta_subtitle: "Кеңес алуға жазылыңыз — ыңғайлы уақытты таңдап, барлық сұрақтарға жауап береміз.",
+    home_cta_phone_label: "Телефон",
+    home_cta_address_label: "Мекенжай",
     testimonials_subtitle: "Әдемі күлкі арқасында өз өмірін өзгерткен адамдардың нақты тарихы",
     testimonial_1: `«Мен стоматологиядағы оң тәжірибеммен бөліскім келеді! Бұл
       медициналық орталық басынан-ақ жоғары клиентке бағдарлануды,
@@ -145,6 +201,12 @@ const translations_main = {
     testimonial_3: `«Кәсіпқой және қамқорлы персоналы бар керемет клиника!
       Клиникада сапалы қызмет көрсету ғана емес, сонымен қатар мейірімді
       атмосфера болғаны өте жағымды.»`,
+    testimonial_author_1: "Перизат Тажжибаева",
+    testimonial_initials_1: "ПТ",
+    testimonial_author_2: "Оксана Савельева",
+    testimonial_initials_2: "ОС",
+    testimonial_author_3: "Сара Амангелді",
+    testimonial_initials_3: "СА",
 
     // Footer
     footer_description: "5 жұлдызды стоматология",
@@ -179,10 +241,28 @@ const translations_main = {
     hero_about: "ABOUT CLINIC",
 
     // Tagline
-    tagline: "WE WORK FOR RESULTS, NOT VOLUME!",
+    tagline: "We work for results, not volume!",
+
+    // Homepage Services
+    home_services_title: "Our Services",
+    home_services_subtitle: "Comprehensive modern dentistry for the whole family",
+    hs_therapy_title: "Therapy & Hygiene",
+    hs_therapy_desc: "Cavity treatment, professional cleaning, and prevention",
+    hs_ortho_title: "Orthodontics",
+    hs_ortho_desc: "Braces and aligners for an even, harmonious smile",
+    hs_implant_title: "Implants",
+    hs_implant_desc: "Reliable tooth restoration with modern implant systems",
+    hs_prostho_title: "Prosthetics",
+    hs_prostho_desc: "Aesthetic crowns and veneers with a natural look",
+    hs_whiten_title: "Whitening",
+    hs_whiten_desc: "Gentle and safe enamel brightening",
+    hs_kids_title: "Pediatric Dentistry",
+    hs_kids_desc: "Gentle care for healthy teeth from an early age",
+    hs_more: "Learn more",
+    hs_all_prices: "View all prices",
 
     // About section
-    mission_title: "OUR MISSION",
+    mission_title: "Our mission",
     mission_text: `We believe that instilling skills of timely visits to the dentist,
       proper oral care, and using quality hygiene products leads to conscious
       patient care for their health. Using high-quality modern treatment methods,
@@ -196,15 +276,22 @@ const translations_main = {
       to recommendations and treatment of entire families, allowing our team
       to be inspired and develop day by day.
       Prevention of dental diseases is the foundation of health and long-term smiles.`,
-    view_works: "VIEW OUR WORKS",
+    view_works: "View our works",
 
     // Ratings
-    ratings_title: "OUR RATINGS",
+    ratings_title: "Our ratings",
     ratings_subtitle: "High patient ratings on leading platforms",
     rating_label: "Rating",
 
     // Testimonials
-    testimonials_title: "PATIENT REVIEWS",
+    testimonials_title: "Patient reviews",
+    all_reviews_btn: "View all reviews",
+
+    // Final CTA
+    home_cta_title: "Ready for a healthy smile?",
+    home_cta_subtitle: "Book a consultation — we'll choose a convenient time and answer all your questions.",
+    home_cta_phone_label: "Phone",
+    home_cta_address_label: "Address",
     testimonials_subtitle: "Real stories of people who changed their lives thanks to a beautiful smile",
     testimonial_1: `«I want to share my positive experience at the dental clinic! This
       medical center showed high client orientation, kindness and professionalism
@@ -218,6 +305,12 @@ const translations_main = {
     testimonial_3: `«Wonderful clinic with professional and caring staff!
       It's very pleasant when the clinic has not only quality service,
       but also a friendly atmosphere.»`,
+    testimonial_author_1: "Perizat Tazzhibayeva",
+    testimonial_initials_1: "PT",
+    testimonial_author_2: "Oksana Savelyeva",
+    testimonial_initials_2: "OS",
+    testimonial_author_3: "Sara Amangeldi",
+    testimonial_initials_3: "SA",
 
     // Footer
     footer_description: "5-star dentistry",
