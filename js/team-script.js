@@ -657,14 +657,14 @@ class TeamPageManager {
 
     const openMenu = () => {
       burger?.classList.add("active")
-      mobileNav?.classList.add("active")
+      mobileNav?.classList.add("open")
       menuOverlay?.classList.add("active")
       document.body.style.overflow = "hidden"
     }
 
     const closeMenuFn = () => {
       burger?.classList.remove("active")
-      mobileNav?.classList.remove("active")
+      mobileNav?.classList.remove("open")
       menuOverlay?.classList.remove("active")
       document.body.style.overflow = ""
     }
